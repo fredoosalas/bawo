@@ -1,0 +1,1196 @@
+/* =========================================
+   LUNTIAN - ABOUT US & LOCATION
+========================================= */
+
+
+/* =========================================
+   1. ABOUT HERO SECTION
+========================================= */
+
+.about-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 620px;
+    padding: 110px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    background: #102E22;
+}
+
+    .about-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+
+        background:
+            linear-gradient(
+                90deg,
+                rgba(13, 41, 30, 0.88),
+                rgba(13, 41, 30, 0.58)
+            ),
+            url("images/WhyLuntian.jpg") center / cover no-repeat;
+
+        transform: scale(1.08);
+        animation: aboutHeroZoom 12s ease-in-out infinite alternate;
+    }
+
+@keyframes aboutHeroZoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.09); }
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 850px;
+    color: #F8F4E9;
+
+    animation: aboutReveal 1s ease-out both;
+}
+
+.about-label {
+    display: inline-block;
+
+    color: #C9A76B;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 6px;
+
+    margin-bottom: 22px;
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: #F8F4E9;
+
+    font-size: clamp(55px, 7vw, 90px);
+    font-weight: 700;
+    line-height: 1.1;
+
+    margin: 0 0 25px;
+}
+
+.about-hero p {
+    max-width: 680px;
+    margin: 0 auto 38px;
+
+    color: #E5E8DE;
+    font-size: 16px;
+    line-height: 2;
+}
+
+.about-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+
+    padding: 17px 30px;
+
+    background: #C9A76B;
+    color: #102E22;
+
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    border: 1px solid #C9A76B;
+    border-radius: 4px;
+
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+    transition: all 0.35s ease;
+}
+
+.about-hero-btn svg {
+    width: 19px;
+    height: 19px;
+    transition: transform 0.35s ease;
+}
+
+.about-hero-btn:hover {
+    background: #F8F4E9;
+    border-color: #F8F4E9;
+    transform: translateY(-5px);
+    box-shadow: 0 13px 28px rgba(0, 0, 0, 0.2);
+}
+
+.about-hero-btn:hover svg {
+    transform: translate(3px, 3px);
+}
+
+
+/* =========================================
+   SHARED SECTION HEADINGS
+========================================= */
+
+.about-section-heading {
+    max-width: 750px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.about-section-heading > span {
+    display: inline-block;
+
+    color: #A1844F;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+
+    margin-bottom: 17px;
+}
+
+.about-section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #102E22;
+
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 700;
+
+    margin: 0 0 20px;
+}
+
+.about-section-heading p {
+    color: #62695B;
+    font-size: 15px;
+    line-height: 2;
+
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   2. MISSION, VISION & GOALS
+========================================= */
+
+.about-purpose {
+    position: relative;
+    padding: 115px 8% 125px;
+    background: #F5EAD5;
+}
+
+
+.purpose-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.purpose-card {
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: rgba(233, 232, 216, 0.96);
+    border: 1px solid rgba(201, 167, 107, 0.4);
+    border-radius: 5px;
+
+    box-shadow: 0 12px 30px rgba(16, 46, 34, 0.08);
+
+    transition: all 0.4s ease;
+}
+
+.purpose-card:hover {
+    transform: translateY(-10px);
+    background: #F8F4E9;
+
+    box-shadow: 0 20px 40px rgba(16, 46, 34, 0.14);
+    border-color: #C9A76B;
+}
+
+.purpose-icon {
+    width: 78px;
+    height: 78px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 27px;
+
+    background: #102E22;
+    color: #C9A76B;
+
+    border-radius: 50%;
+
+    transition: all 0.4s ease;
+}
+
+.purpose-icon svg {
+    width: 32px;
+    height: 32px;
+    stroke-width: 1.7;
+}
+
+.purpose-card:hover .purpose-icon {
+    background: #C9A76B;
+    color: #102E22;
+
+    transform: rotate(6deg) scale(1.08);
+}
+
+.purpose-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #102E22;
+
+    font-size: 25px;
+    margin: 0 0 18px;
+}
+
+.purpose-card p {
+    color: #62695B;
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+
+/* =========================================
+   3. WHAT MAKES US SPECIAL
+========================================= */
+
+.about-special {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 115px 8% 125px;
+    background: #102E22;
+}
+
+.about-special::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            rgba(13, 41, 30, 0.88),
+            rgba(13, 41, 30, 0.88)
+        ),
+        url("images/FeaturedBackground.jpg") center / cover no-repeat;
+
+    animation: aboutHeroZoom 12s ease-in-out infinite alternate;
+}
+
+/* Light text over the image background */
+.about-special .about-section-heading > span {
+    color: #D8BD87;
+}
+
+.about-special .about-section-heading h2 {
+    color: #F8F4E9;
+}
+
+.about-special .about-section-heading p {
+    color: #E0E5DB;
+}
+
+.special-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.special-card {
+    padding: 38px 23px;
+
+    text-align: center;
+
+    background: #F8F4E9;
+    border: 1px solid rgba(201, 167, 107, 0.35);
+    border-radius: 5px;
+
+    transition: all 0.4s ease;
+}
+
+.special-card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 18px 35px rgba(16, 46, 34, 0.12);
+
+    border-color: #C9A76B;
+}
+
+.special-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 23px;
+
+    color: #C9A76B;
+    background: #102E22;
+
+    border-radius: 50%;
+
+    transition: all 0.4s ease;
+}
+
+.special-icon svg {
+    width: 29px;
+    height: 29px;
+    stroke-width: 1.7;
+}
+
+.special-card:hover .special-icon {
+    color: #102E22;
+    background: #C9A76B;
+
+    transform: scale(1.1);
+}
+
+.special-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #102E22;
+
+    font-size: 21px;
+    margin: 0 0 14px;
+}
+
+.special-card p {
+    color: #62695B;
+    font-size: 13px;
+    line-height: 1.9;
+
+    margin: 0;
+}
+
+
+
+/* =========================================
+   4. OUR LOCATION - NEW DESIGN
+========================================= */
+
+.about-location {
+    position: relative;
+    overflow: hidden;
+    padding: 110px 8% 120px;
+    background: #173D2B;
+    color: #F8F4E9;
+}
+
+
+/* Light typography for the forest-green location section */
+.location-heading > span,
+.location-small-label {
+    color: #D8BD87;
+}
+
+.location-heading h2,
+.location-info h3 {
+    color: #F8F4E9;
+}
+
+.location-heading p,
+.location-info > p,
+.location-note p {
+    color: #E0E5DB;
+}
+
+/* Location heading */
+
+.location-heading {
+    max-width: 750px;
+    margin: 0 auto 65px;
+
+    text-align: center;
+}
+
+.location-heading > span {
+    display: inline-block;
+
+    color: #A1844F;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+
+    margin-bottom: 18px;
+}
+
+.location-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: #102E22;
+
+    font-size: clamp(36px, 5vw, 55px);
+
+    margin: 0 0 20px;
+}
+
+.location-heading p {
+    color: #62695B;
+    font-size: 15px;
+    line-height: 2;
+
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+/* Main layout */
+
+.location-content {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 55px;
+
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* Left information */
+
+.location-info {
+    padding: 20px 0;
+    animation: aboutReveal 1s ease-out both;
+}
+
+.location-small-label {
+    color: #A1844F;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.location-info h3 {
+    font-family: 'Playfair Display', serif;
+    color: #102E22;
+
+    font-size: 35px;
+    margin: 17px 0;
+}
+
+.location-info > p {
+    color: #62695B;
+    font-size: 14px;
+    line-height: 2;
+
+    margin-bottom: 30px;
+}
+
+/* Address card */
+
+.location-details {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    padding: 25px;
+
+    background: #F8F4E9;
+    border: 1px solid rgba(201, 167, 107, 0.4);
+    border-radius: 6px;
+
+    box-shadow: 0 10px 25px rgba(16, 46, 34, 0.07);
+
+    transition: transform 0.35s ease;
+}
+
+.location-details:hover {
+    transform: translateY(-5px);
+}
+
+.location-detail-icon {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #102E22;
+    color: #C9A76B;
+
+    border-radius: 50%;
+}
+
+.location-detail-icon svg {
+    width: 25px;
+    height: 25px;
+}
+
+.location-details span {
+    color: #A1844F;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.location-details h4 {
+    font-family: 'Playfair Display', serif;
+    color: #102E22;
+
+    font-size: 21px;
+    margin: 5px 0;
+}
+
+.location-details p {
+    color: #62695B;
+    font-size: 12px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+/* Decorative note */
+
+.location-note {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-top: 25px;
+}
+
+.location-note svg {
+    width: 23px;
+    height: 23px;
+
+    flex-shrink: 0;
+    color: #A1844F;
+}
+
+.location-note p {
+    color: #62695B;
+    font-size: 12px;
+    font-style: italic;
+
+    margin: 0;
+}
+
+/* Map card */
+
+.location-map-card {
+    overflow: hidden;
+
+    background: #F8F4E9;
+    border: 1px solid rgba(201, 167, 107, 0.45);
+    border-radius: 7px;
+
+    box-shadow: 0 18px 45px rgba(16, 46, 34, 0.12);
+
+    animation: aboutReveal 1s ease-out 0.2s both;
+}
+
+.location-map-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 24px 28px;
+
+    background: #102E22;
+    color: #F8F4E9;
+}
+
+.location-map-header span {
+    color: #C9A76B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.location-map-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+
+    margin: 7px 0 0;
+}
+
+.location-map-header > svg {
+    width: 28px;
+    height: 28px;
+    color: #C9A76B;
+}
+
+.location-map iframe {
+    display: block;
+
+    width: 100%;
+    height: 400px;
+
+    border: 0;
+}
+
+.location-map-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 19px 25px;
+
+    color: #62695B;
+    font-size: 12px;
+}
+
+.location-map-footer svg {
+    width: 19px;
+    height: 19px;
+    color: #A1844F;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    .location-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-location {
+        padding: 80px 7%;
+    }
+
+    .location-heading {
+        margin-bottom: 45px;
+    }
+
+    .location-heading h2 {
+        font-size: 36px;
+    }
+
+    .location-heading > span {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .location-info h3 {
+        font-size: 30px;
+    }
+
+    .location-map-header {
+        padding: 20px;
+    }
+
+    .location-map iframe {
+        height: 330px;
+    }
+}
+
+
+/* =========================================
+   5. VISIT LUNTIAN CTA
+========================================= */
+
+.about-visit {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 430px;
+    padding: 100px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    background: #102E22;
+}
+
+    .about-visit::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+
+        background:
+            linear-gradient(
+                rgba(13, 41, 30, 0.86),
+                rgba(13, 41, 30, 0.86)
+            ),
+            url("images/FeaturedBackground.jpg") center / cover no-repeat;
+
+        animation: aboutHeroZoom 12s ease-in-out infinite alternate;
+    }
+
+.about-visit-content {
+    position: relative;
+    z-index: 1;
+
+    max-width: 750px;
+    margin: 0 auto;
+
+    animation: aboutReveal 1s ease-out both;
+}
+
+@keyframes aboutReveal {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.about-visit-content > span {
+    display: inline-block;
+
+    color: #C9A76B;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 5px;
+
+    margin-bottom: 20px;
+}
+
+.about-visit h2 {
+    font-family: 'Playfair Display', serif;
+    color: #F8F4E9;
+
+    font-size: clamp(38px, 5vw, 62px);
+
+    margin: 0 0 22px;
+}
+
+.about-visit p {
+    color: #E0E5DB;
+    font-size: 15px;
+    line-height: 2;
+
+    max-width: 600px;
+    margin: 0 auto 35px;
+}
+
+.about-visit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 19px 37px;
+
+    background: #C9A76B;
+    color: #102E22;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    border-radius: 4px;
+    transition: all 0.35s ease;
+}
+
+.about-visit-btn svg {
+    width: 19px;
+    height: 19px;
+    transition: transform 0.35s ease;
+}
+
+.about-visit-btn:hover {
+    background: #F8F4E9;
+    transform: translateY(-5px);
+}
+
+.about-visit-btn:hover svg {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   6. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .purpose-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .special-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .location-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        min-height: 520px;
+        padding: 85px 7%;
+    }
+
+    .about-hero h1 {
+        font-size: 48px;
+    }
+
+    .about-hero p {
+        font-size: 14px;
+    }
+
+    .about-label {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .about-purpose,
+    .about-special,
+    .about-location {
+        padding: 80px 7%;
+    }
+
+    .about-section-heading {
+        margin-bottom: 45px;
+    }
+
+    .about-section-heading h2 {
+        font-size: 37px;
+    }
+
+    .about-section-heading > span {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .purpose-container,
+    .special-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .purpose-card {
+        padding: 38px 25px;
+    }
+
+    .special-card {
+        padding: 35px 25px;
+    }
+
+    .location-content {
+        gap: 32px;
+    }
+
+
+
+    .about-visit {
+        min-height: 400px;
+        padding: 80px 7%;
+    }
+
+    .about-visit-content > span {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .about-visit p {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================
+   7. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-hero::before,
+    .about-hero-content,
+    .about-visit::before,
+    .about-visit-content {
+        animation: none !important;
+    }
+
+    .about-purpose *,
+    .about-special *,
+    .about-visit-btn,
+    .about-hero-btn {
+        transition: none !important;
+    }
+
+}
+
+
+/* =========================================
+   8. FINAL PAGE DETAILS
+========================================= */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+.nav-links > a.active {
+    color: #C9A76B;
+}
+
+.purpose-card,
+.special-card {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+    .about-hero-btn,
+    .about-visit-btn {
+        padding: 16px 23px;
+        font-size: 11px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .about-hero::before,
+    .about-hero-content,
+    .about-special::before,
+    .about-visit::before,
+    .about-visit-content,
+    .location-info,
+    .location-map-card {
+        animation: none !important;
+    }
+
+    .about-purpose *,
+    .about-special *,
+    .about-visit-btn,
+    .about-hero-btn,
+    .location-details {
+        transition: none !important;
+    }
+}
+
+/* =========================================
+   FINAL VISUAL FIXES
+   Mission/Vision/Goals + Location
+========================================= */
+
+/* Mission, Vision & Goals: match the image background
+   and visual layout of What Makes Us Special. */
+.about-purpose {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 115px 8% 125px;
+    background: #102E22;
+}
+
+.about-purpose::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(
+            rgba(13, 41, 30, 0.88),
+            rgba(13, 41, 30, 0.88)
+        ),
+        url("images/AboutBackground.jpg") center / cover no-repeat;
+    animation: aboutHeroZoom 12s ease-in-out infinite alternate;
+}
+
+.about-purpose .about-section-heading > span {
+    color: #D8BD87;
+}
+
+.about-purpose .about-section-heading h2 {
+    color: #F8F4E9;
+}
+
+.about-purpose .about-section-heading p {
+    color: #E0E5DB;
+}
+
+/* Keep the same card appearance used in What Makes Us Special. */
+.purpose-container {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    max-width: 1250px;
+    gap: 25px;
+}
+
+.purpose-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 38px 23px;
+    background: #F8F4E9;
+    border: 1px solid rgba(201, 167, 107, 0.35);
+    border-radius: 5px;
+    box-shadow: none;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.purpose-card:hover {
+    transform: translateY(-9px);
+    background: #F8F4E9;
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.18);
+    border-color: #C9A76B;
+}
+
+.purpose-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 23px;
+}
+
+.purpose-icon svg {
+    width: 29px;
+    height: 29px;
+}
+
+.purpose-card h3 {
+    font-size: 21px;
+    margin: 0 0 14px;
+}
+
+.purpose-card p {
+    color: #62695B;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* Location: clear light typography on the forest-green background. */
+.about-location {
+    background: #173D2B;
+    color: #F8F4E9;
+}
+
+.about-location .location-heading > span,
+.about-location .location-small-label {
+    color: #D8BD87;
+}
+
+.about-location .location-heading h2,
+.about-location .location-info h3 {
+    color: #F8F4E9;
+}
+
+.about-location .location-heading p,
+.about-location .location-info > p,
+.about-location .location-note p {
+    color: #E0E5DB;
+}
+
+.about-location .location-content {
+    grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(30px, 5vw, 60px);
+}
+
+.about-location .location-info {
+    min-width: 0;
+}
+
+.about-location .location-details {
+    background: #F8F4E9;
+    border: 1px solid rgba(201, 167, 107, 0.55);
+}
+
+.about-location .location-details span {
+    color: #8C7040;
+}
+
+.about-location .location-details h4 {
+    color: #102E22;
+}
+
+.about-location .location-details p {
+    color: #62695B;
+}
+
+.about-location .location-note svg {
+    color: #D8BD87;
+}
+
+.about-location .location-map-card {
+    min-width: 0;
+}
+
+.about-location .location-map-header {
+    background: #102E22;
+    color: #F8F4E9;
+}
+
+.about-location .location-map-footer {
+    background: #F8F4E9;
+    color: #62695B;
+}
+
+.about-location .location-map-footer svg {
+    color: #8C7040;
+}
+
+@media (max-width: 1000px) {
+    .purpose-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-location .location-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-purpose {
+        padding: 80px 7%;
+    }
+
+    .purpose-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .about-location {
+        padding: 80px 7%;
+    }
+
+    .about-location .location-info h3 {
+        font-size: 30px;
+    }
+
+    .about-location .location-details {
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .about-location .location-map iframe {
+        height: 330px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-purpose::before {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,1067 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUNTIAN | Filipino Cafeteria</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- EXTERNAL CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =================================
+         NAVIGATION BAR
+    ================================== -->
+
+    <header class="navbar">
+
+        <a href="index.html#home" class="logo">
+            <span class="brand-name">LUNTIAN</span>
+            <span class="brand-subtitle">CAFETERIA</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <!-- HOME DROPDOWN -->
+            <div class="home-dropdown">
+
+                <button class="home-dropdown-toggle"
+                    id="homeDropdownToggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="homeDropdownMenu">
+
+                    <span>HOME</span>
+
+                    <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                        <path d="m6 9 6 6 6-6"/>
+                    </svg>
+
+                </button>
+
+                <div class="home-dropdown-menu" id="homeDropdownMenu">
+
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#about">About Luntian</a>
+                    <a href="index.html#featured">Featured Foods</a>
+                    <a href="index.html#why-luntian">Why Choose Luntian?</a>
+                    <a href="index.html#story">Our Story</a>
+                    <a href="index.html#food-video">Filipino Food Video</a>
+                    <a href="index.html#footer">Footer</a>
+
+                </div>
+
+            </div>
+
+            <!-- OUR MENU -->
+            <a href="menu.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M17 3v18M17 3c-4 4-4 8 0 9"/>
+                </svg>
+                <span>OUR MENU</span>
+            </a>
+
+            <!-- HOW TO ORDER -->
+            <a href="how-to-order.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M8 4H5v18h14V4h-3M9 2h6v4H9zM8 11h8M8 15h8M8 19h5"/>
+                </svg>
+                <span>HOW TO ORDER</span>
+            </a>
+
+            <!-- ABOUT & LOCATION -->
+            <a href="about.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                <span>ABOUT &amp; LOCATION</span>
+            </a>
+
+            <!-- CONTACT -->
+            <a href="contact.html">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="m3 7 9 7 9-7"/>
+                </svg>
+                <span>CONTACT</span>
+            </a>
+
+            <!-- SHOPPING CART -->
+            <a href="menu.html#cart" class="cart-link"
+                aria-label="Shopping cart">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                    <circle cx="10" cy="21" r="1"/>
+                    <circle cx="18" cy="21" r="1"/>
+                </svg>
+
+                <span>CART</span>
+                <span class="cart-count">0</span>
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =================================
+         HERO SECTION
+    ================================== -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">
+                A TASTE OF HOME <span></span>
+            </p>
+
+            <h1>
+                Filipino food,<br>
+                made with <em>heart.</em>
+            </h1>
+
+            <p class="hero-description">
+                Enjoy comforting Filipino favorites, freshly prepared
+                and served at prices made for students.
+                Good food, great prices, happy students.
+            </p>
+
+            <a href="#featured" class="hero-button">
+                EXPLORE OUR MENU <span>→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         ABOUT LUNTIAN
+    ================================== -->
+
+    <section class="about" id="about">
+
+        <p class="about-subtitle">
+            WHERE FLAVOR MEETS COMFORT
+        </p>
+
+        <div class="about-content">
+
+            <h2>
+                More than food,
+                <span>a place to feel at home.</span>
+            </h2>
+
+            <p class="about-description">
+                Welcome to Luntian! We bring comforting Filipino
+                favorites closer to everyone through delicious
+                meals, warm service, and student-friendly prices.
+
+                Because good food is meant to be shared and
+                enjoyed by all.
+            </p>
+
+            <p class="about-bisaya">
+                Kaon na ta! <span>Padayon!</span>
+            </p>
+
+        </div>
+
+        <div class="about-image">
+            <img src="images/Luntian.jpg" alt="Luntian Cafeteria">
+            <span class="image-shine"></span>
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         LUNTIAN COLLECTION / FEATURED FOODS
+    ================================== -->
+
+    <section class="featured-foods" id="featured">
+
+        <div class="featured-heading">
+
+            <p class="featured-subtitle">LUNTIAN COLLECTION</p>
+
+            <h2>A Little Something for Everyone</h2>
+
+            <p class="featured-description">
+                Explore our favorite meals, snacks, sweet treats,
+                and refreshing drinks.
+            </p>
+
+        </div>
+
+
+        <!-- CATEGORY BUTTONS -->
+        <div class="collection-tabs">
+
+            <button class="collection-tab active"
+                data-category="main" aria-pressed="true">
+                <span class="tab-icon">🍽</span>
+                Main Dishes
+            </button>
+
+            <button class="collection-tab"
+                data-category="snacks" aria-pressed="false">
+                <span class="tab-icon">🥟</span>
+                Snacks
+            </button>
+
+            <button class="collection-tab"
+                data-category="desserts" aria-pressed="false">
+                <span class="tab-icon">🍰</span>
+                Desserts
+            </button>
+
+            <button class="collection-tab"
+                data-category="drinks" aria-pressed="false">
+                <span class="tab-icon">🥤</span>
+                Drinks
+            </button>
+
+        </div>
+
+
+        <!-- FOOD CARDS -->
+        <div class="featured-container" id="collection-container">
+
+            <!-- MAIN DISHES -->
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Adobo.jpg" alt="Filipino Adobo">
+                </div>
+                <div class="food-info">
+                    <h3>Adobo</h3>
+                    <p>A classic Filipino favorite, slow-cooked in a savory blend of soy sauce, vinegar, garlic, and spices.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Pancit.jpg" alt="Pancit">
+                </div>
+                <div class="food-info">
+                    <h3>Pancit</h3>
+                    <p>Delicious stir-fried noodles mixed with fresh vegetables and savory seasonings, perfect for sharing.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Sinigang.jpg" alt="Sinigang">
+                </div>
+                <div class="food-info">
+                    <h3>Sinigang</h3>
+                    <p>A comforting Filipino sour soup filled with tender ingredients and fresh vegetables.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Lumpia.jpg" alt="Lumpia">
+                </div>
+                <div class="food-info">
+                    <h3>Lumpia</h3>
+                    <p>Crispy golden spring rolls filled with seasoned meat, making every bite deliciously satisfying.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Tilapia.jpg" alt="Crispy Fried Tilapia">
+                </div>
+                <div class="food-info">
+                    <h3>Crispy Fried Tilapia</h3>
+                    <p>Golden and crispy fried tilapia, a simple Filipino favorite best enjoyed with warm rice.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/ChickenAdobo.jpg" alt="Chicken Adobo">
+                </div>
+                <div class="food-info">
+                    <h3>Chicken Adobo</h3>
+                    <p>Tender chicken simmered in a rich, flavorful sauce with garlic, vinegar, and soy sauce.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Spaghetti.jpg" alt="Filipino Spaghetti">
+                </div>
+                <div class="food-info">
+                    <h3>Filipino Spaghetti</h3>
+                    <p>A sweet and savory Filipino-style spaghetti topped with delicious sauce and generous servings.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Menudo.jpg" alt="Menudo">
+                </div>
+                <div class="food-info">
+                    <h3>Menudo</h3>
+                    <p>A hearty Filipino tomato-based stew with tender pork, potatoes, carrots, and flavorful seasonings.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="main">
+                <div class="food-image">
+                    <img src="images/Tinola.jpg" alt="Chicken Tinola">
+                </div>
+                <div class="food-info">
+                    <h3>Chicken Tinola</h3>
+                    <p>A comforting Filipino chicken soup with fresh green papaya and aromatic ginger in a flavorful broth.</p>
+                </div>
+            </a>
+
+
+            <!-- SNACKS -->
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/Turon.jpg" alt="Turon">
+                </div>
+                <div class="food-info">
+                    <h3>Turon</h3>
+                    <p>Crispy banana rolls coated in caramelized sugar, perfect for a quick snack.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/BananaCue.jpg" alt="Banana Cue">
+                </div>
+                <div class="food-info">
+                    <h3>Banana Cue</h3>
+                    <p>Sweet bananas coated in golden caramelized sugar on a stick.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/CheeseSticks.jpg" alt="Cheese Sticks">
+                </div>
+                <div class="food-info">
+                    <h3>Cheese Sticks</h3>
+                    <p>Golden and crispy wrappers filled with warm, delicious cheese.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/Siomai.jpg" alt="Siomai">
+                </div>
+                <div class="food-info">
+                    <h3>Siomai</h3>
+                    <p>Flavorful steamed dumplings served with a delicious dipping sauce.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/FishBalls.jpg" alt="Fish Balls">
+                </div>
+                <div class="food-info">
+                    <h3>Fish Balls</h3>
+                    <p>Popular Filipino street food served golden and warm with a flavorful dipping sauce.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/KwekKwek.jpg" alt="Kwek-Kwek">
+                </div>
+                <div class="food-info">
+                    <h3>Kwek-Kwek</h3>
+                    <p>Boiled quail eggs coated in orange batter and deep-fried until crispy.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/Calamares.jpg" alt="Calamares">
+                </div>
+                <div class="food-info">
+                    <h3>Calamares</h3>
+                    <p>Crispy battered squid rings served with a tasty dipping sauce.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/PotatoFries.jpg" alt="Potato Fries">
+                </div>
+                <div class="food-info">
+                    <h3>Potato Fries</h3>
+                    <p>Golden potato strips seasoned and cooked until perfectly crispy.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="snacks" hidden>
+                <div class="food-image">
+                    <img src="images/Siopao.jpg" alt="Siopao">
+                </div>
+                <div class="food-info">
+                    <h3>Siopao</h3>
+                    <p>A soft and fluffy steamed bun filled with savory, well-seasoned meat. A warm and satisfying Filipino-Chinese favorite, perfect for a quick snack.</p>
+                </div>
+            </a>
+
+
+            <!-- DESSERTS -->
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/MangoGraham.jpg" alt="Mango Graham">
+                </div>
+                <div class="food-info">
+                    <h3>Mango Graham</h3>
+                    <p>A creamy and refreshing dessert layered with sweet mangoes and graham crackers.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/HaloHalo.jpg" alt="Halo-Halo">
+                </div>
+                <div class="food-info">
+                    <h3>Halo-Halo</h3>
+                    <p>A colorful Filipino dessert made with shaved ice, sweet ingredients, and creamy toppings.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/LecheFlan.jpg" alt="Leche Flan">
+                </div>
+                <div class="food-info">
+                    <h3>Leche Flan</h3>
+                    <p>A smooth and creamy Filipino custard dessert topped with golden caramel syrup.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/MaisConYelo.jpg" alt="Mais con Yelo">
+                </div>
+                <div class="food-info">
+                    <h3>Mais con Yelo</h3>
+                    <p>A refreshing Filipino treat made with sweet corn, shaved ice, milk, and sugar.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/BukoPandan.jpg" alt="Buko Pandan">
+                </div>
+                <div class="food-info">
+                    <h3>Buko Pandan</h3>
+                    <p>A creamy dessert with young coconut strips, pandan-flavored jelly, and sweet cream.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/FruitSalad.jpg" alt="Fruit Salad">
+                </div>
+                <div class="food-info">
+                    <h3>Fruit Salad</h3>
+                    <p>A sweet and creamy mix of fruits combined with a rich and refreshing dressing.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/Biko.jpg" alt="Biko">
+                </div>
+                <div class="food-info">
+                    <h3>Biko</h3>
+                    <p>A traditional Filipino rice cake made with glutinous rice, coconut milk, and brown sugar. Soft, chewy, and topped with a sweet caramelized coconut layer.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/majablanca.jpg" alt="Maja Blanca">
+                </div>
+                <div class="food-info">
+                    <h3>Maja Blanca</h3>
+                    <p>A creamy Filipino coconut pudding made with coconut milk, cornstarch, and sugar, topped with toasted latik. Smooth, sweet, and delightfully refreshing.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="desserts" hidden>
+                <div class="food-image">
+                    <img src="images/kutsinta.jpg" alt="Kutsinta">
+                </div>
+                <div class="food-info">
+                    <h3>Kutsinta</h3>
+                    <p>A soft and chewy Filipino rice cake made with rice flour and brown sugar, giving it a sweet, caramel-like flavor. Often topped with grated coconut for an extra touch of goodness.</p>
+                </div>
+            </a>
+
+
+            <!-- DRINKS -->
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/bukojuice.jpg" alt="Buko Juice">
+                </div>
+                <div class="food-info">
+                    <h3>Buko Juice</h3>
+                    <p>A naturally refreshing drink made from fresh young coconut water, often served with tender coconut strips.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/calamansi.jpg" alt="Calamansi Juice">
+                </div>
+                <div class="food-info">
+                    <h3>Calamansi Juice</h3>
+                    <p>A refreshing citrus drink made from freshly squeezed calamansi, water, and a touch of sweetness.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/SagotGulaman.jpg" alt="Sago't Gulaman">
+                </div>
+                <div class="food-info">
+                    <h3>Sago't Gulaman</h3>
+                    <p>A classic Filipino refreshment with chewy sago pearls and gulaman.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/Lemonade.jpg" alt="Lemonade">
+                </div>
+                <div class="food-info">
+                    <h3>Lemonade</h3>
+                    <p>A cool and refreshing citrus drink with a bright, sweet, and tangy taste.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/icetea.jpg" alt="Ice Tea">
+                </div>
+                <div class="food-info">
+                    <h3>Ice Tea</h3>
+                    <p>A cool and refreshing brewed tea drink with a light sweetness, served over ice for a simple and satisfying refreshment.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/pineapple.jpg" alt="Pineapple Juice">
+                </div>
+                <div class="food-info">
+                    <h3>Pineapple Juice</h3>
+                    <p>A tropical drink with a naturally sweet and tangy pineapple flavor.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/Cucumber.jpg" alt="Cucumber Lemonade">
+                </div>
+                <div class="food-info">
+                    <h3>Cucumber Lemonade</h3>
+                    <p>A light and refreshing blend of cucumber and lemon with a cooling taste.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/Chocolate.jpg" alt="Chocolate Drink">
+                </div>
+                <div class="food-info">
+                    <h3>Chocolate Drink</h3>
+                    <p>A creamy chocolate beverage served chilled for a sweet and satisfying refreshment.</p>
+                </div>
+            </a>
+
+            <a href="menu.html" class="food-card" data-category="drinks" hidden>
+                <div class="food-image">
+                    <img src="images/Strawberry.jpg" alt="Strawberry Milk">
+                </div>
+                <div class="food-info">
+                    <h3>Strawberry Milk</h3>
+                    <p>A creamy and refreshing milk drink with a sweet strawberry flavor.</p>
+                </div>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         WHY CHOOSE LUNTIAN
+    ================================== -->
+
+    <section class="why-luntian" id="why-luntian">
+
+        <div class="why-content">
+
+            <div class="why-heading">
+                <p class="why-subtitle">THE LUNTIAN DIFFERENCE</p>
+
+                <h2>Why Choose Luntian?</h2>
+
+                <p class="why-description">
+                    More than just a meal, Luntian brings together good food,
+                    familiar flavors, and a welcoming experience for everyone.
+                </p>
+            </div>
+
+            <div class="why-container">
+
+                <div class="why-card">
+                    <span class="why-icon">♡</span>
+                    <h3>Student-Friendly Prices</h3>
+                    <p>
+                        Enjoy delicious and satisfying meals at prices
+                        that are friendly to every student's budget.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <span class="why-icon">✦</span>
+                    <h3>Made with Care</h3>
+                    <p>
+                        Every meal is prepared with care to bring you
+                        comforting food and a satisfying experience.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <span class="why-icon">♨</span>
+                    <h3>Filipino Favorites</h3>
+                    <p>
+                        Enjoy familiar Filipino dishes and local favorites
+                        that bring the taste of home closer to you.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="why-ending">
+                Good food brings people together.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         OUR STORY SECTION
+    ================================== -->
+
+    <section class="our-story" id="story">
+
+        <div class="story-container">
+
+            <!-- STORY IMAGE -->
+            <div class="story-image">
+                <img
+                    src="images/OurStory.jpg"
+                    alt="People sharing a Filipino meal together"
+                    onclick="openStoryImage()"
+                    title="Click to view image"
+                >
+            </div>
+
+            <!-- STORY CONTENT -->
+            <div class="story-content">
+
+                <span class="story-subtitle">OUR HEART, OUR STORY</span>
+
+                <h2>
+                    Every meal has
+                    <span>a story to tell.</span>
+                </h2>
+
+                <p>
+                    At Luntian, we believe that food is more than
+                    something we eat. It is a way to share happiness,
+                    create memories, and bring people together.
+                </p>
+
+                <p>
+                    Inspired by the warmth of Filipino culture,
+                    Luntian brings comforting Filipino favorites
+                    closer to everyone through delicious meals
+                    and affordable prices.
+                </p>
+
+                <p class="story-bisaya">
+                    "Sa matag pagkaon, adunay kalipay ug gugma
+                    nga atong ipaambit."
+                </p>
+
+                <span class="story-translation">
+                    In every meal, there is happiness and love to share.
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         FILIPINO FOOD VIDEO SECTION
+    ================================== -->
+
+    <section class="food-video-section" id="food-video">
+
+        <div class="food-video-container">
+
+            <span class="video-subtitle">
+                A CELEBRATION OF FILIPINO CUISINE
+            </span>
+
+            <h2>The Flavors We Call Home</h2>
+
+            <p class="video-description">
+                A taste of tradition, culture, and the food
+                that brings us together.
+            </p>
+
+            <div class="food-video">
+                <video controls preload="metadata">
+                    <source src="images/video.mp4" type="video/mp4">
+                    Your browser does not support the video.
+                </video>
+            </div>
+
+            <p class="video-closing">
+                Lasang Pinoy, Pusong Luntian.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================
+         LUNTIAN FOOTER
+    ================================== -->
+
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- BRAND AND QUICK SUMMARY -->
+            <div class="footer-brand">
+
+                <a href="index.html#home" class="footer-logo">LUNTIAN</a>
+
+                <span class="footer-brand-subtitle">
+                    FILIPINO CAFETERIA
+                </span>
+
+                <p class="footer-description">
+                    Fresh, affordable daily meals.
+                    Bringing Filipino flavors closer to everyone,
+                    one meal at a time.
+                </p>
+
+                <h4>Accepted Payments</h4>
+
+                <div class="payment-methods">
+                    <span>Cash</span>
+                    <span>GCash</span>
+                    <span>Maya</span>
+                    <span>Cards</span>
+                </div>
+
+            </div>
+
+
+            <!-- OPERATING HOURS -->
+            <div class="footer-hours">
+
+                <h3>Operating Hours</h3>
+
+                <div class="hours-item">
+                    <span>Monday – Friday</span>
+                    <span>7:00 AM – 7:00 PM</span>
+                </div>
+
+                <div class="hours-item">
+                    <span>Saturday</span>
+                    <span>8:00 AM – 3:00 PM</span>
+                </div>
+
+                <div class="hours-item">
+                    <span>Sunday</span>
+                    <span>Closed</span>
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html#home">
+                    <span class="footer-link-icon">⌂</span>
+                    HOME
+                </a>
+
+                <a href="menu.html">
+                    <span class="footer-link-icon">☷</span>
+                    OUR MENU
+                </a>
+
+                <a href="order.html">
+                    <span class="footer-link-icon">▤</span>
+                    HOW TO ORDER
+                </a>
+
+                <a href="about.html">
+                    <span class="footer-link-icon">♡</span>
+                    ABOUT &amp; LOCATION
+                </a>
+
+                <a href="contact.html">
+                    <span class="footer-link-icon">✉</span>
+                    CONTACT
+                </a>
+
+            </div>
+
+
+            <!-- LOCATION AND CONTACT -->
+            <div class="footer-contact">
+
+                <h3>Find Us</h3>
+
+                <p>
+                    <span class="contact-icon">📍</span>
+                    Mandaue City, Cebu, Philippines
+                </p>
+
+                <p>
+                    <span class="contact-icon">☎</span>
+                    <a href="tel:+639001234567">
+                        +63 900 123 4567
+                    </a>
+                </p>
+
+                <p>
+                    <span class="contact-icon">✉</span>
+                    <a href="mailto:luntiancafeteria@gmail.com">
+                        luntiancafeteria@gmail.com
+                    </a>
+                </p>
+
+                <h4>Follow Us</h4>
+
+                <div class="social-links">
+
+                    <!-- INSTAGRAM -->
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" class="social-icon">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1"/>
+                        </svg>
+                        <span>- @LuntianCafeteria</span>
+                    </a>
+
+                    <!-- FACEBOOK -->
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" class="social-icon">
+                            <path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v5h4v-5h3l1-4h-4V9c0-1 .4-1 1-1z"/>
+                        </svg>
+                        <span>- @LuntianCafeteriaMandaue</span>
+                    </a>
+
+                    <!-- GMAIL -->
+                    <a href="mailto:luntiancafeteria@gmail.com">
+                        <svg viewBox="0 0 24 24" class="social-icon">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m4 7 8 6 8-6"/>
+                        </svg>
+                        <span>- luntiancafeteria@gmail.com</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 LUNTIAN CAFETERIA. All Rights Reserved.
+            </p>
+
+            <p>
+                Fresh Food, Happy Moments.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =================================
+         OUR STORY IMAGE POPUP
+    ================================== -->
+
+    <div class="story-image-modal" id="storyImageModal">
+
+        <div class="story-image-modal-content">
+
+            <button class="story-image-close"
+                type="button"
+                onclick="closeStoryImage()"
+                aria-label="Close image">
+                &times;
+            </button>
+
+            <img
+                src="images/OurStory.jpg"
+                alt="People sharing a Filipino meal together">
+
+            <div class="story-image-caption">
+
+                <h3>Sharing Food, Sharing Happiness</h3>
+
+                <p>
+                    Food brings people together. Every Filipino meal
+                    is an opportunity to share stories, create memories,
+                    and enjoy moments with the people we love.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         FOOD DETAILS POPUP
+    ================================== -->
+
+    <div class="food-modal" id="foodModal" hidden>
+
+        <div class="food-modal-overlay" id="foodModalOverlay"></div>
+
+        <div class="food-modal-content">
+
+            <button class="food-modal-close" id="foodModalClose"
+                type="button" aria-label="Close">
+                &times;
+            </button>
+
+            <div class="food-modal-image">
+                <img id="modalFoodImage" src="" alt="">
+            </div>
+
+            <div class="food-modal-details">
+
+                <p class="modal-subtitle">DISCOVER THE FLAVOR</p>
+
+                <span class="modal-category" id="modalFoodCategory">
+                    MAIN DISHES
+                </span>
+
+                <h2 id="modalFoodName">Food Name</h2>
+
+                <div class="modal-divider"></div>
+
+                <p class="modal-description">
+                    <span id="modalFoodDescription">Food description goes here.</span>
+                </p>
+
+                <div class="modal-highlight">
+                    <span class="highlight-icon">✦</span>
+                    <span>Made with love, served with comfort.</span>
+                </div>
+
+                <button class="modal-order-button" id="modalOrderButton" type="button">
+                    ORDER NOW <span>→</span>
+                </button>
+
+            </div>
+
+            <div class="modal-navigation">
+
+                <span class="modal-counter" id="modalFoodCounter">
+                    01 / 09
+                </span>
+
+                <div class="modal-arrows">
+
+                    <button id="modalPrevious" type="button"
+                        aria-label="Previous food">
+                        ←
+                    </button>
+
+                    <button id="modalNext" type="button"
+                        aria-label="Next food">
+                        →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <!-- JAVASCRIPT -->
+    <script src="navigation.js"></script>
+    <script src="./script.js"></script>
+
+
+</body>
+</html>

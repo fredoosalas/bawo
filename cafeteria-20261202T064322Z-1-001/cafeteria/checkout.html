@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | LUNTIAN Cafeteria</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- SHARED CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CHECKOUT CSS -->
+    <link rel="stylesheet" href="checkout.css">
+
+    <!-- LUCIDE ICONS -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+
+    <header class="navbar">
+
+        <a href="index.html#home" class="logo">
+            <span class="brand-name">LUNTIAN</span>
+            <span class="brand-subtitle">CAFETERIA</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <div class="home-dropdown">
+
+                <button class="home-dropdown-toggle"
+                    id="homeDropdownToggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="homeDropdownMenu">
+
+                    <span>HOME</span>
+
+                    <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                        <path d="m6 9 6 6 6-6"/>
+                    </svg>
+
+                </button>
+
+                <div class="home-dropdown-menu" id="homeDropdownMenu">
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#about">About Luntian</a>
+                    <a href="index.html#featured">Featured Foods</a>
+                    <a href="index.html#why-luntian">Why Choose Luntian?</a>
+                    <a href="index.html#story">Our Story</a>
+                    <a href="index.html#food-video">Filipino Food Video</a>
+                    <a href="index.html#footer">Footer</a>
+                </div>
+
+            </div>
+
+            <a href="menu.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M17 3v18M17 3c-4 4-4 8 0 9"/>
+                </svg>
+                <span>OUR MENU</span>
+            </a>
+
+            <a href="how-to-order.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M8 4H5v18h14V4h-3M9 2h6v4H9zM8 11h8M8 15h8M8 19h5"/>
+                </svg>
+                <span>HOW TO ORDER</span>
+            </a>
+
+            <a href="about.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                <span>ABOUT &amp; LOCATION</span>
+            </a>
+
+            <a href="contact.html">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="m3 7 9 7 9-7"/>
+                </svg>
+                <span>CONTACT</span>
+            </a>
+
+            <a href="menu.html#cart" class="cart-link"
+                aria-label="Shopping cart">
+
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                    <circle cx="10" cy="21" r="1"/>
+                    <circle cx="18" cy="21" r="1"/>
+                </svg>
+
+                <span>CART</span>
+                <span class="cart-count">0</span>
+
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ================= CHECKOUT HEADER ================= -->
+
+    <section class="checkout-heading">
+
+        <span class="checkout-eyebrow">ALMOST THERE!</span>
+
+        <h1>Complete Your Order</h1>
+
+        <p>
+            Review your selections, provide your details,
+            and choose your preferred payment method.
+        </p>
+
+    </section>
+
+
+    <!-- ================= CHECKOUT CONTENT ================= -->
+
+    <main class="checkout-container">
+
+        <div class="checkout-layout">
+
+            <!-- LEFT COLUMN -->
+
+            <div class="checkout-main">
+
+
+                <!-- CUSTOMER INFORMATION -->
+
+                <section class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">01</span>
+
+                        <div>
+                            <h2>Customer Information</h2>
+                            <p>Tell us who we're preparing this order for.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="checkout-field">
+
+                        <label for="customerName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="customerName"
+                            name="customerName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+                </section>
+
+
+                <!-- FOOD ALLERGIES -->
+
+                <section class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">02</span>
+
+                        <div>
+                            <h2>Food Allergies</h2>
+                            <p>Select all that apply.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="allergy-options">
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Peanuts">
+                            <span>Peanuts</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Dairy">
+                            <span>Dairy</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Eggs">
+                            <span>Eggs</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Seafood">
+                            <span>Seafood</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Shellfish">
+                            <span>Shellfish</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Soy">
+                            <span>Soy</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Wheat / Gluten">
+                            <span>Wheat / Gluten</span>
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="allergies" value="Other" id="otherAllergy">
+                            <span>Other</span>
+                        </label>
+
+                    </div>
+
+
+                    <div id="otherAllergyField" class="other-allergy-field" hidden>
+
+                        <label for="otherAllergyText">
+                            Please specify your allergy:
+                        </label>
+
+                        <input
+                            type="text"
+                            id="otherAllergyText"
+                            placeholder="Enter other allergies"
+                        >
+
+                    </div>
+
+
+                    <p class="allergy-notice">
+                        Please note: Allergy information will be shared with
+                        cafeteria staff. We cannot guarantee an allergen-free
+                        meal or prevent cross-contact.
+                    </p>
+
+                </section>
+
+
+                <!-- SPECIAL INSTRUCTIONS -->
+
+                <section class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">03</span>
+
+                        <div>
+                            <h2>Special Instructions</h2>
+                            <p>Let us know if you have any food preparation requests.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="checkout-field">
+
+                        <label for="specialInstructions">
+                            Additional Requests <span>(Optional)</span>
+                        </label>
+
+                        <textarea
+                            id="specialInstructions"
+                            rows="3"
+                            placeholder="Example: Less spicy, sauce on the side, no onions..."
+                        ></textarea>
+
+                    </div>
+
+                </section>
+
+
+                <!-- PAYMENT METHOD -->
+
+                <section class="checkout-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">04</span>
+
+                        <div>
+                            <h2>Payment Method</h2>
+                            <p>Choose how you would like to pay.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="payment-options">
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="paymentMethod"
+                                value="Cash"
+                                required
+                            >
+
+                            <span class="payment-option-content">
+                                <i data-lucide="banknote"></i>
+                                <span>Cash</span>
+                            </span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="paymentMethod"
+                                value="GCash"
+                            >
+
+                            <span class="payment-option-content">
+                                <i data-lucide="wallet"></i>
+                                <span>GCash</span>
+                            </span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="paymentMethod"
+                                value="Maya"
+                            >
+
+                            <span class="payment-option-content">
+                                <i data-lucide="smartphone"></i>
+                                <span>Maya</span>
+                            </span>
+
+                        </label>
+
+
+                        <label class="payment-option">
+
+                            <input
+                                type="radio"
+                                name="paymentMethod"
+                                value="Cards"
+                            >
+
+                            <span class="payment-option-content">
+                                <i data-lucide="credit-card"></i>
+                                <span>Cards</span>
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- RIGHT COLUMN: ORDER SUMMARY -->
+
+            <aside class="checkout-sidebar">
+
+                <section class="checkout-card order-summary-card">
+
+                    <div class="checkout-card-heading">
+
+                        <span class="checkout-number">05</span>
+
+                        <div>
+                            <h2>Your Order</h2>
+                            <p>Review your selected items.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div id="checkoutItems" class="checkout-items">
+
+                        <!-- Cart items appear here -->
+
+                    </div>
+
+
+                    <div class="checkout-total">
+
+                        <span>Total Amount</span>
+
+                        <strong id="checkoutTotal">₱0.00</strong>
+
+                    </div>
+
+
+                    <p class="checkout-summary-note">
+                        Please check your order details before placing your order.
+                    </p>
+
+
+                    <button type="button" id="confirmOrderBtn"
+                        class="place-order-button">
+
+                        PLACE ORDER
+
+                        <i data-lucide="arrow-right"></i>
+
+                    </button>
+
+
+                    <a href="menu.html" class="back-to-menu">
+                        <i data-lucide="arrow-left"></i>
+                        Back to Menu
+                    </a>
+
+                </section>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="navigation.js"></script>
+    <script src="checkout.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>

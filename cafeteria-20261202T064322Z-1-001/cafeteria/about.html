@@ -1,0 +1,615 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>About Us | LUNTIAN Cafeteria</title>
+
+        <!-- GOOGLE FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+        <!-- MAIN CSS -->
+        <link rel="stylesheet" href="style.css">
+
+        <!-- ABOUT PAGE CSS -->
+        <link rel="stylesheet" href="about.css">
+    </head>
+
+    <body>
+
+        <!-- =====================================
+        NAVIGATION BAR
+    ====================================== -->
+    <header class="navbar">
+
+        <a href="index.html#home" class="logo">
+            <span class="brand-name">LUNTIAN</span>
+            <span class="brand-subtitle">CAFETERIA</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <div class="home-dropdown">
+                <button class="home-dropdown-toggle"
+                    id="homeDropdownToggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="homeDropdownMenu">
+
+                    <span>HOME</span>
+                    <svg class="dropdown-arrow" viewBox="0 0 24 24">
+                        <path d="m6 9 6 6 6-6"/>
+                    </svg>
+                </button>
+
+                <div class="home-dropdown-menu" id="homeDropdownMenu">
+                    <a href="index.html#home">Home</a>
+                    <a href="index.html#about">About Luntian</a>
+                    <a href="index.html#featured">Featured Foods</a>
+                    <a href="index.html#why-luntian">Why Choose Luntian?</a>
+                    <a href="index.html#story">Our Story</a>
+                    <a href="index.html#food-video">Filipino Food Video</a>
+                    <a href="index.html#footer">Footer</a>
+                </div>
+            </div>
+
+            <a href="menu.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M4 3v7a3 3 0 0 0 6 0V3M7 3v18M17 3v18M17 3c-4 4-4 8 0 9"/>
+                </svg>
+                <span>OUR MENU</span>
+            </a>
+
+            <a href="how-to-order.html">
+                <svg viewBox="0 0 24 24">
+                    <path d="M8 4H5v18h14V4h-3M9 2h6v4H9zM8 11h8M8 15h8M8 19h5"/>
+                </svg>
+                <span>HOW TO ORDER</span>
+            </a>
+
+            <a href="about.html" class="active">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 21s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                <span>ABOUT &amp; LOCATION</span>
+            </a>
+
+            <a href="contact.html">
+                <svg viewBox="0 0 24 24">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="m3 7 9 7 9-7"/>
+                </svg>
+                <span>CONTACT</span>
+            </a>
+
+            <a href="menu.html#cart" class="cart-link"
+                aria-label="Shopping cart">
+                <svg viewBox="0 0 24 24">
+                    <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6"/>
+                    <circle cx="10" cy="21" r="1"/>
+                    <circle cx="18" cy="21" r="1"/>
+                </svg>
+                <span>CART</span>
+                <span class="cart-count">0</span>
+            </a>
+
+        </nav>
+    </header>
+
+
+        <!-- =====================================
+            1. ABOUT LUNTIAN
+        ====================================== -->
+
+        <section class="about-hero">
+
+            <div class="about-hero-content">
+
+                <span class="about-label">GET TO KNOW US</span>
+
+                <h1>About LUNTIAN</h1>
+
+                <p>
+                    A place where good food, affordable meals,
+                    and warm moments come together.
+                    Discover what makes LUNTIAN a place worth visiting.
+                </p>
+
+                <a href="#our-story" class="about-hero-btn">
+                <span>DISCOVER OUR STORY</span>
+                <i data-lucide="arrow-down-right"></i>
+    </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+            2. MISSION, VISION & GOALS
+        ====================================== -->
+
+        <section class="about-purpose" id="our-story">
+
+            <div class="about-section-heading">
+
+                <span>WHAT WE STAND FOR</span>
+
+                <h2>Our Mission, Vision & Goals</h2>
+
+                <p>
+                    The values and purpose that guide LUNTIAN
+                    in serving our customers.
+                </p>
+
+            </div>
+
+
+            <div class="purpose-container">
+
+                <div class="purpose-card">
+
+                    <div class="purpose-icon">
+                        <i data-lucide="target"></i>
+                    </div>
+
+                    <h3>Our Mission</h3>
+
+                    <p>
+                        To provide delicious, affordable, and
+                        satisfying meals while creating a welcoming
+                        dining experience for everyone.
+                    </p>
+
+                </div>
+
+
+                <div class="purpose-card">
+
+                    <div class="purpose-icon">
+                        <i data-lucide="eye"></i>
+                    </div>
+
+                    <h3>Our Vision</h3>
+
+                    <p>
+                        To become a trusted cafeteria known for
+                        quality food, friendly service, and a
+                        comfortable place where people can enjoy
+                        every meal.
+                    </p>
+
+                </div>
+
+
+                <div class="purpose-card">
+
+                    <div class="purpose-icon">
+                        <i data-lucide="flag"></i>
+                    </div>
+
+                    <h3>Our Goals</h3>
+
+                    <p>
+                        To serve quality meals, maintain affordable
+                        prices, provide excellent customer service,
+                        and continuously improve our food and dining
+                        experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+            3. WHAT MAKES US SPECIAL
+        ====================================== -->
+
+        <section class="about-special">
+
+            <div class="about-section-heading">
+
+                <span>THE LUNTIAN EXPERIENCE</span>
+
+                <h2>What Makes Us Special</h2>
+
+                <p>
+                    More than just a place to eat,
+                    LUNTIAN brings together the things
+                    that make every meal enjoyable.
+                </p>
+
+            </div>
+
+
+            <div class="special-container">
+
+                <div class="special-card">
+
+                    <div class="special-icon">
+                        <i data-lucide="wallet"></i>
+                    </div>
+
+                    <h3>Affordable Meals</h3>
+
+                    <p>
+                        Enjoy satisfying meals at prices
+                        that are friendly to your budget.
+                    </p>
+
+                </div>
+
+
+                <div class="special-card">
+
+                    <div class="special-icon">
+                        <i data-lucide="leaf"></i>
+                    </div>
+
+                    <h3>Quality Ingredients</h3>
+
+                    <p>
+                        We value delicious food prepared
+                        with care and attention to quality.
+                    </p>
+
+                </div>
+
+
+                <div class="special-card">
+
+                    <div class="special-icon">
+                        <i data-lucide="utensils"></i>
+                    </div>
+
+                    <h3>Filipino Favorites</h3>
+
+                    <p>
+                        Enjoy familiar and comforting
+                        Filipino-inspired meals.
+                    </p>
+
+                </div>
+
+
+                <div class="special-card">
+
+                    <div class="special-icon">
+                        <i data-lucide="heart"></i>
+                    </div>
+
+                    <h3>Friendly Service</h3>
+
+                    <p>
+                        We aim to make every customer
+                        feel welcome and appreciated.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    
+    <!-- =====================================
+        4. OUR LOCATION
+    ====================================== -->
+
+    <section class="about-location">
+
+        <div class="location-heading">
+            <span>COME FIND YOUR WAY TO US</span>
+            <h2>A Little Place to Enjoy Good Food</h2>
+            <p>
+                Good food is closer than you think.
+                Find LUNTIAN Cafeteria and enjoy a welcoming
+                place for delicious and affordable meals.
+            </p>
+        </div>
+
+        <div class="location-content">
+
+            <div class="location-info">
+
+                <span class="location-small-label">OUR LOCATION</span>
+
+                <h3>Find Us at LUNTIAN</h3>
+
+                <p>
+                    Whether you're looking for a quick meal
+                    or a place to enjoy your favorite Filipino
+                    dishes, we'd be happy to welcome you.
+                </p>
+
+                <div class="location-details">
+
+                    <div class="location-detail-icon">
+                        <i data-lucide="map-pin"></i>
+                    </div>
+
+                    <div>
+                        <span>VISIT US</span>
+                        <h4>Alang-Alang</h4>
+                        <p>
+                            Mandaue City, Cebu, Philippines
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="location-note">
+                    <i data-lucide="leaf"></i>
+                    <p>
+                        A welcoming place, good food,
+                        and moments worth sharing.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="location-map-card">
+
+                <div class="location-map-header">
+                    <div>
+                        <span>FIND YOUR WAY</span>
+                        <h3>LUNTIAN Cafeteria</h3>
+                    </div>
+
+                    <i data-lucide="navigation"></i>
+                </div>
+
+                <div class="location-map">
+
+                    <iframe
+                        src="https://www.google.com/maps?q=Alang-Alang,Mandaue%20City,Cebu,Philippines&output=embed"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+
+                </div>
+
+                <div class="location-map-footer">
+                    <i data-lucide="map-pin"></i>
+                    <span>Alang-Alang, Mandaue City, Cebu</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+        <!-- =====================================
+            5. VISIT LUNTIAN CAFETERIA
+        ====================================== -->
+
+        <section class="about-visit">
+
+            <div class="about-visit-content">
+
+                <span>GOOD FOOD IS WAITING</span>
+
+                <h2>Visit LUNTIAN Cafeteria</h2>
+
+                <p>
+                    Discover affordable favorites and
+                    enjoy a satisfying meal with us.
+                    We look forward to serving you!
+                </p>
+
+                <a href="menu.html" class="about-visit-btn">
+                    EXPLORE OUR MENU
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+            LUNTIAN FOOTER
+        ================================== -->
+
+        <footer class="footer" id="footer">
+
+            <div class="footer-container">
+
+                <!-- BRAND AND QUICK SUMMARY -->
+                <div class="footer-brand">
+
+                    <a href="index.html#home" class="footer-logo">LUNTIAN</a>
+
+                    <span class="footer-brand-subtitle">
+                        FILIPINO CAFETERIA
+                    </span>
+
+                    <p class="footer-description">
+                        Fresh, affordable daily meals.
+                        Bringing Filipino flavors closer to everyone,
+                        one meal at a time.
+                    </p>
+
+                    <h4>Accepted Payments</h4>
+
+                    <div class="payment-methods">
+                        <span>Cash</span>
+                        <span>GCash</span>
+                        <span>Maya</span>
+                        <span>Cards</span>
+                    </div>
+
+                </div>
+
+
+                <!-- OPERATING HOURS -->
+                <div class="footer-hours">
+
+                    <h3>Operating Hours</h3>
+
+                    <div class="hours-item">
+                        <span>Monday – Friday</span>
+                        <span>7:00 AM – 7:00 PM</span>
+                    </div>
+
+                    <div class="hours-item">
+                        <span>Saturday</span>
+                        <span>8:00 AM – 3:00 PM</span>
+                    </div>
+
+                    <div class="hours-item">
+                        <span>Sunday</span>
+                        <span>Closed</span>
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK LINKS -->
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <a href="index.html#home">
+                        <span class="footer-link-icon">⌂</span>
+                        HOME
+                    </a>
+
+                    <a href="menu.html">
+                        <span class="footer-link-icon">☷</span>
+                        OUR MENU
+                    </a>
+
+                    <a href="how-to-order.html">
+                        <span class="footer-link-icon">▤</span>
+                        HOW TO ORDER
+                    </a>
+
+                    <a href="about.html">
+                        <span class="footer-link-icon">♡</span>
+                        ABOUT &amp; LOCATION
+                    </a>
+
+                    <a href="contact.html">
+                        <span class="footer-link-icon">✉</span>
+                        CONTACT
+                    </a>
+
+                </div>
+
+
+                <!-- LOCATION AND CONTACT -->
+                <div class="footer-contact">
+
+                    <h3>Find Us</h3>
+
+                    <p>
+                        <span class="contact-icon">📍</span>
+                        Mandaue City, Cebu, Philippines
+                    </p>
+
+                    <p>
+                        <span class="contact-icon">☎</span>
+                        <a href="tel:+639001234567">
+                            +63 900 123 4567
+                        </a>
+                    </p>
+
+                    <p>
+                        <span class="contact-icon">✉</span>
+                        <a href="mailto:luntiancafeteria@gmail.com">
+                            luntiancafeteria@gmail.com
+                        </a>
+                    </p>
+
+                    <h4>Follow Us</h4>
+
+                    <div class="social-links">
+
+                        <!-- INSTAGRAM -->
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" class="social-icon">
+                                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                                <circle cx="12" cy="12" r="4"/>
+                                <circle cx="17.5" cy="6.5" r="1"/>
+                            </svg>
+                            <span>- @LuntianCafeteria</span>
+                        </a>
+
+                        <!-- FACEBOOK -->
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" class="social-icon">
+                                <path d="M14 8h3V4h-3c-3 0-5 2-5 5v3H6v4h3v5h4v-5h3l1-4h-4V9c0-1 .4-1 1-1z"/>
+                            </svg>
+                            <span>- @LuntianCafeteriaMandaue</span>
+                        </a>
+
+                        <!-- GMAIL -->
+                        <a href="mailto:luntiancafeteria@gmail.com">
+                            <svg viewBox="0 0 24 24" class="social-icon">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <path d="m4 7 8 6 8-6"/>
+                            </svg>
+                            <span>- luntiancafeteria@gmail.com</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER BOTTOM -->
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 LUNTIAN CAFETERIA. All Rights Reserved.
+                </p>
+
+                <p>
+                    Fresh Food, Happy Moments.
+                </p>
+
+            </div>
+
+        </footer>
+
+
+        <!-- =====================================
+            SCRIPTS
+        ====================================== -->
+
+        <script src="https://unpkg.com/lucide@latest"></script>
+
+        <script>
+            lucide.createIcons();
+        </script>
+
+        <script src="navigation.js"></script>
+
+    </body>
+    </html>
